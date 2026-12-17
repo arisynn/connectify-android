@@ -45,3 +45,10 @@ android/*.iml
 Thumbs.db
 *.tmp
 *.log
+
+# Kotlin Android gameplay preview
+/native-app/build/
+/native-engine/build/
+/native-root/build/
+/native-root/local.properties
+/native-root/.kotlin/
